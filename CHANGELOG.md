@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 (2026-12-23)
+
+- 插件安装清单新增 Schemastery 3.20.2-alpha.3，保留原版本范围。
+- The plugin manifest now accepts Schemastery 3.20.2-alpha.3. Previous version ranges remain in the manifest.
+
 ## Unreleased
 
 - Allow explicitly configured subscription search fallbacks after a provider failure; bound each attempt, preserve cancellation, and report exhausted attempts.
