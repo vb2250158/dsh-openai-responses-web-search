@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9 (2026-12-29)
+
+- 扩展兼容范围，新增 Schemastery 3.21.1-alpha.1。
+- Add Schemastery 3.21.1-alpha.1 to the supported version ranges.
+
 ## 0.1.8 (2026-12-26)
 
 - 安装清单增加对 Schemastery 3.20.2-alpha.4 的支持，原有版本范围保持不变。
